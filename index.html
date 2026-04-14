@@ -1,11 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- styles -->
+    <link rel="stylesheet" href="styles.css" />
+    <!-- remixicons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
     <title>dropdown</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <div class="container">
+      <button class="select" id="select">
+        <span class="content">Select an Item</span>
+        <span class="icon">
+            <i class="ri-arrow-down-s-line"></i>
+        </span>
+      </button>
+      <ul class="dropdown " id="dropdown">
+        <li class="option">First Item</li>
+        <li class="option">Second Item</li>
+        <li class="option">Third Item</li>
+        <li class="option">Fourth Item</li>
+        <li class="option">Fifth Item</li>
+      </ul>
+    </div>
+
+    <!-- script -->
+    <script src="main.js"></script>
+  </body>
 </html>
