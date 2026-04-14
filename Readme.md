@@ -27,3 +27,4 @@ A lightweight, interactive dropdown menu built with vanilla HTML, CSS, and JavaS
 
 ## Project link 
 - link : https://github.com/Krypt0kn1te/dropdown-project
+- link : https://roadmap.sh/projects/custom-dropdown
